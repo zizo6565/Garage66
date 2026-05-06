@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ALT Motorservice — design system */
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 100% 4%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 100% 4%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 0 100% 40%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 0 100% 60%;
+    --primary-dark: 0 100% 30%;
+
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 30% 8%;
+    --muted-foreground: 240 6% 60%;
+
+    --accent: 0 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 100% 11%;
+    --input: 0 100% 6%;
+    --ring: 0 100% 40%;
+
+    --radius: 0.5rem;
+
+    --gradient-hero: radial-gradient(ellipse 70% 60% at 80% 40%, hsl(0 100% 30% / 0.27) 0%, transparent 70%),
+                     radial-gradient(ellipse 40% 40% at 10% 80%, hsl(0 100% 20% / 0.2) 0%, transparent 70%);
+    --shadow-glow: 0 0 24px hsl(0 100% 40% / 0.5);
+
+    --sidebar-background: 0 0% 4%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 0 100% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 100% 10%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 100% 11%;
+    --sidebar-ring: 0 100% 40%;
+  }
+
+  .dark { /* always dark */ }
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Outfit', sans-serif;
+  }
+  h1, h2, h3 { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.02em; }
+}

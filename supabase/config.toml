@@ -1,0 +1,7 @@
+project_id = "nbdhtxurolrlwgwmskml"
+
+[functions.admin]
+verify_jwt = false
+
+[functions.public-availability]
+verify_jwt = false
